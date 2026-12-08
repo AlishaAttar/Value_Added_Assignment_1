@@ -228,7 +228,7 @@ body {
 .course {
     display: flex;
     align-items: center;
-    gap: 10px;
+  
     margin-bottom: 20px;
 }
 
@@ -258,7 +258,7 @@ body {
 }
 
 .course-progress span {
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .progress-bar {
@@ -271,7 +271,7 @@ body {
 .fill {
     height: 5px;
     background-color: #7045d5;
-    border-radius: 10px;
+    border-radius:10px;
 }
 
 .first {
@@ -291,13 +291,13 @@ body {
 .assignment {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 20px;
+  
+    margin-bottom:20px;
 }
 
 .assignment img {
-    width: 16px;
-    height: 16px;
+    width:15px;
+    height:15px;
 }
 
 .assignment-name {
@@ -305,7 +305,7 @@ body {
 }
 
 .assignment-name h4 {
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .assignment-name p {
@@ -317,7 +317,7 @@ body {
 .assignment span {
     color: #d94b65;
     background-color: #ffe8ed;
-    padding: 5px 8px;
+    padding: 5px 7px;
     border-radius: 10px;
     font-size: 10px;
 }
